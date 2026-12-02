@@ -31,6 +31,3 @@ P2: Multi-agent decision making.
 P3: Probabilistic inference and tracking.
 
 P4: Planning and learning in competitive environments (culminates in a Pac-Man agent tournament).
-
-Autograder:
-For automated evaluation, I use the open-source EduLinq Autograder, along with its Python interface, which is already listed as a requirement. This tool provides immediate feedback and ensures code correctness as I iterate through different AI implementations.
