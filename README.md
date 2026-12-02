@@ -1,7 +1,5 @@
 AI Agents Project
 
-Hello!
-
 This repository contains all material and  code for my personal exploration and development of Artificial Intelligence agents, built on top of foundational work from the UCSC's AI/ML course. While this is an independent project, I want to acknowledge and thank the course staff and contributors whose excellent materials served as a starting point for much of this work.
 
 Credits:
